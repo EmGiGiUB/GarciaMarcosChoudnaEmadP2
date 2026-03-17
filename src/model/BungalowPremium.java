@@ -1,6 +1,8 @@
-package prog2.vista.model;
+package model;
 
-public class BungalowPremium extends Bungalow{
+import prog2.vista.model.Bungalow;
+
+public class BungalowPremium extends Bungalow {
     private String midaBungalow;
     private int habitacions;
     private int placesPersones;

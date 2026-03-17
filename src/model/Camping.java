@@ -1,12 +1,13 @@
-package prog2.vista.model;
+package model;
 
 import prog2.vista.ExcepcioDadaInvalida;
 import prog2.vista.ExcepcioElementRepetit;
 import prog2.vista.ExcepcioReserva;
+import prog2.vista.model.Bungalow;
+import prog2.vista.model.Glamping;
 
 import java.time.LocalDate;
 import java.util.ArrayList;
-import java.time.temporal.ChronoUnit;
 
 public class Camping implements InCamping {
 
@@ -135,7 +136,7 @@ public class Camping implements InCamping {
     public void afegirBungalow(String nom_, String idAllotjament_, String mida, int habitacions, int placesPersones,
                                int placesParquing, boolean terrassa, boolean tv, boolean aireFred) throws ExcepcioElementRepetit {
         if (buscarAllotjament(idAllotjament_) == null) {
-            Bungalow nouBungalow = new Bungalow(nom_, idAllotjament_, mida, habitacions, placesPersones, placesParquing, terrassa, tv, aireFred);
+            prog2.vista.model.Bungalow nouBungalow = new Bungalow(nom_, idAllotjament_, mida, habitacions, placesPersones, placesParquing, terrassa, tv, aireFred);
             allotjamentsCamping.add(nouBungalow);
         } else {
             throw new ExcepcioElementRepetit("El alojamiento con el id: " + idAllotjament_ + " ya existe.");
@@ -174,7 +175,7 @@ public class Camping implements InCamping {
                                String material, boolean casaMascota) throws ExcepcioElementRepetit {
 
         if (buscarAllotjament(idAllotjament_) == null) {
-            Glamping nouGlamping = new Glamping(nom_,idAllotjament_, mida, habitacions,placesPersones, material, casaMascota);
+            prog2.vista.model.Glamping nouGlamping = new Glamping(nom_,idAllotjament_, mida, habitacions,placesPersones, material, casaMascota);
             allotjamentsCamping.add(nouGlamping);
         } else {
             throw new ExcepcioElementRepetit("El alojamiento con el id: " + idAllotjament_ + " ya existe.");

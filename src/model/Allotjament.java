@@ -1,4 +1,4 @@
-package prog2.vista.model;
+package model;
 
 public abstract class Allotjament implements InAllotjament{
     protected String nom;

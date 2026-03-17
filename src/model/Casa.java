@@ -1,6 +1,8 @@
-package prog2.vista.model;
+package model;
 
-public abstract class Casa extends Allotjament{
+import prog2.vista.model.Allotjament;
+
+public abstract class Casa extends Allotjament {
     String midaC;
     int habitacions;
     int placesPersones;

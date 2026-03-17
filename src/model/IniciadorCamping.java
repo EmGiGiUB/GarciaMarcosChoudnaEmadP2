@@ -1,4 +1,4 @@
-package prog2.vista.model;
+package model;
 
 public class IniciadorCamping {
 }

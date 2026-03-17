@@ -1,6 +1,8 @@
-package prog2.vista.model;
+package model;
 
-public class Parcela extends Allotjament{
+import prog2.vista.model.Allotjament;
+
+public class Parcela extends Allotjament {
     private float medidaParcela;
     private boolean conexionElectrica;
     public Parcela(String nom_, String id_, float medidaParcela_, boolean conexionElectrica_) {

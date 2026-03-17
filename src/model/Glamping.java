@@ -1,4 +1,6 @@
-package prog2.vista.model;
+package model;
+
+import prog2.vista.model.Casa;
 
 public class Glamping extends Casa {
 

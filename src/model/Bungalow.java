@@ -1,6 +1,8 @@
-package prog2.vista.model;
+package model;
 
-public class Bungalow extends Casa{
+import prog2.vista.model.Casa;
+
+public class Bungalow extends Casa {
 
     private int placesParking;
     private boolean terrassa;

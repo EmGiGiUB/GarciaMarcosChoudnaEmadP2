@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/CodiBase/CodiBase.iml" filepath="$PROJECT_DIR$/CodiBase/CodiBase.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GarciaMarcosChoudnaEmadP2.iml" filepath="$PROJECT_DIR$/GarciaMarcosChoudnaEmadP2.iml" />
+    </modules>
+  </component>
+</project>
